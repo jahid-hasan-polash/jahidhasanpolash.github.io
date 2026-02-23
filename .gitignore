@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude dev config
+.claude/
+
+# GitHub Pages helper (keep locally, push manually if needed)
+.nojekyll
